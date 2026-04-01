@@ -1,0 +1,46 @@
+{
+  "branch_classes": [
+    "CE",
+    "CSE",
+    "Chemical",
+    "ECE",
+    "EE",
+    "IT",
+    "ME"
+  ],
+  "tier_classes": [
+    "Tier-1",
+    "Tier-2",
+    "Tier-3"
+  ],
+  "feature_order": [
+    "branch_encoded",
+    "college_tier_encoded",
+    "cgpa",
+    "backlogs",
+    "coding_skills",
+    "dsa_score",
+    "aptitude_score",
+    "communication_skills",
+    "ml_knowledge",
+    "system_design",
+    "internships",
+    "projects_count",
+    "certifications",
+    "hackathons",
+    "open_source_contributions",
+    "extracurriculars"
+  ],
+  "placement_metrics": {
+    "accuracy": 0.6936,
+    "precision": 0.7163,
+    "recall": 0.915,
+    "f1_score": 0.8035,
+    "roc_auc": 0.6771
+  },
+  "salary_metrics": {
+    "mae": 0.9624,
+    "rmse": 1.2053,
+    "r2_score": 0.7843
+  }
+}
