@@ -2,7 +2,7 @@
   "rewrites": [
     {
       "source": "/api/:match*",
-      "destination": "https://placement-predictor-api.onrender.com/api/:match*"
+      "destination": "https://placement-predictor-api-v0f9.onrender.com/api/:match*"
     },
     {
       "source": "/(.*)",
